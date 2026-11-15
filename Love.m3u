@@ -34,13 +34,17 @@ https://livetv.hotstar.com/mp1/gec-india-1540068286/7f555c63f0854f7b873768194368
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","User-Agent":"Virat","Cookie":"hdntl=exp=1794315697~acl=%2f*~id=32ba5ffc2add49caa7e2cf3b8bd20e6d~data=hdntl~hmac=b52494210718587634cf05b6bcd48b04a257f4ddb6fe4fd0db00ead1e05a34d1"}
 https://livetv.hotstar.com/mp1/gec-india-1540068286/7f555c63f0854f7b8737681943681333/index.mpd
 
-#EXTINF:-1 tvg-id="4" ,
+#EXTINF:-1 tvg-id="zt" group-title="Telugu" tvg-logo="http://103.176.90.118/picons-dino/logos/zeetelugu.jpg",ZEE TELUGU
+https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281780
 
-#EXTINF:-1 tvg-id="5" ,
+#EXTINF:-1 tvg-id="zc" group-title="Movie" tvg-logo="http://103.176.90.118/picons-dino/logos/zeecinemalu.jpg",ZEE CINEMALU
+https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281803
 
-#EXTINF:-1 tvg-id="6" ,
+#EXTINF:-1 tvg-id="zc" group-title="movie" tvg-logo="http://103.176.90.118/picons-dino/logos/zeecinemahd.png",ZEE CINEMA
+https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281278
 
-#EXTINF:-1 tvg-id="7" ,
+#EXTINF:-1 tvg-id="xplore" group-title="|AS| INDIA" tvg-logo="http://103.176.90.118/picons-dino/logos/andtvhd.png", &xplore
+https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281295
 
 #EXTINF:-1 ,xplorer
 http://hin1.packetcdn.me:8972/8ff02c8d28529a5abbb9b83129c27a025b65b8619f23165e256c08e81eb6bbb36d47d9e1/index.m3u8?token=d72621db79392354a47e8e372733511f8d81b00e2bdbea771061cea2a2dabb9049ad0d2fcfff3bc63d59cd25dee9fb1059361232a86b97f6bf1d8f7348f357de34998e111a-83348641456a560c456288e4a35788ee
