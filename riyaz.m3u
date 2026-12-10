@@ -7,10 +7,10 @@
 http://sflex.fun/Sflex-Jio/300346/manifest.mpd
 
 #EXTINF:-1 tvg-id="ZCLU" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467977325_l_medium.jpg" group-title="Movies" tvg-language="Telugu",Zee Cinemalu HD
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281803
+http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=8399&deviceMac=00:1A:79:12:AB:2A
 
 #EXTINF:-1 tvg-id="ZC" tvg-logo="https://img.media.jio.com/tvpimages/76/6/300330_1768289569650_l_medium.jpg" group-title="Movies" tvg-language="Hindi",Zee Cinema HD
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281278
+http://1.sharkpro.ink:80/live/5124584151/7972790963/652698.ts
 
 #EXTINF:-1 tvg-id="zc" tvg-logo="https://img.media.jio.com/tvpimages/64/80/300310_1753869347739_l_medium.jpg" group-title="Movies" tvg-language="Hindi",Zee Cinema
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -34,7 +34,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 http://sflex.fun/Sflex-Jio/301986/manifest.mpd
 
 #EXTINF:-1 tvg-id="&xplore" tvg-logo="https://img.media.jio.com/tvpimages/57/69/300322_1768298093901_l_medium.jpg" group-title="Movies" tvg-language="Hindi",&xplor HD
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281295
+http://tv.cloudcdn.me:80/live.ts?channelId=80371&uid=8399&deviceMac=00:1A:79:12:AB:2A
 
 #EXTINF:-1 tvg-id="&xplo" tvg-logo="https://img.media.jio.com/tvpimages/57/69/300322_1768298093901_l_medium.jpg" group-title="Movies" tvg-language="Hindi",&xplor HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -55,7 +55,7 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 http://sflex.fun/Sflex-Jio/302077/manifest.mpd
 
 #EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu HD
-https://fifabdmob.site/TG@RANAPKBD/MAC3/SBHGOLD/play.m3u8?id=281780
+http://1.sharkpro.ink:80/live/5124584151/7972790963/652688.ts
 
 #EXTINF:-1 tvg-id="zt" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu" tvg-language="Telugu",Zee Telugu HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
