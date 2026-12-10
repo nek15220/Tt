@@ -61,6 +61,6 @@ http://hin1.packetcdn.me:8972/8ff02c8d28529a5abbb9b83129c27a025b65b8619f23165e25
 #EXTHTTP:{"User-Agent": "Virat", "Referer": "https://www.jiotv.com/", "Origin": "https://www.jiotv.com/", "Cookie": "__hdnea__=st=1791560210~exp=1791563810~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=8531ed6e7b4de43d35d4814cd54133605ec8361b6d843543cdfe5d35912b5f2a"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id=ztel
+#EXTINF:-1 tvg-id=g ,ztel
 http://1.sharkpro.ink:80/live/5124584151/7972790963/652688.ts
 
