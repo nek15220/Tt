@@ -63,6 +63,9 @@ http://1.sharkpro.ink:80/live/5124584151/7972790963/652688.ts
 #KODIPROP:inputstream.adaptive.license_key=http://sflex.fun/keylicense/304102
 http://sflex.fun/Sflex-Jio/304102/manifest.mpd
 
+#EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu HD
+http://livebox.pro:80/live/Hs123/Hs123/23316.ts
+
 #EXTINF:-1 tvg-id="zac" tvg-logo="https://img.media.jio.com/tvpimages/57/61/300309_1753870628536_l_medium.jpg" group-title="Movies" tvg-language="Hindi",Anmol Cinema
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
