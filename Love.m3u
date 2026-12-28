@@ -6,7 +6,8 @@ http://tm-tl-ml.packetcdn.me:8372/8ff02c8d28529a5abbb9b83129ca6b184b74b6709b2013
 #EXTINF:-1 tvg-id="2" ,zt
 http://tm-tl-ml.packetcdn.me:8372/8ff02c8d28529a5abbb9b83129ca6b184b63ba728b2a075e2870/index.m3u8?token=6645fe6056e6f53e7aec8b4667bed503bd258a0f5f906bc0c8a77407892ca4c059aad39c6779c7d207ac65b9378813eb83ead9b044140dae04d97e0772bb2dbb83dfa967bf-00fefcfb353a163ec2b0c3f06156026d
 
-#EXTINF:-1 tvg-id="3" ,
+#EXTINF:-1 tvg-id="3" ,zee telugu
+http://sflex.live/SFlex-Vzy/manifest.php?id=665
 
 #EXTINF:-1 tvg-name="Maa Movies Digital" tvg-logo="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/2722/1782288522722-h.jpg" group-title="Movies", Maa Movies Digital
 #KODIPROP:inputstream=inputstream.adaptive
