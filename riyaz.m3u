@@ -1,10 +1,10 @@
 #EXTM3U 
 
-#EXTINF:-1 tvg-id="zclu" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298487528_l_medium.jpg" group-title="Movies" tvg-language="Telugu",Zee Cinemalu
+#EXTINF:-1 tvg-id="413" tvg-logo="https://img.media.jio.com/tvpimages/36/74/300346_1768298487528_l_medium.jpg" group-title="Movies" tvg-language="Telugu",Zee Cinemalu
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=http://sflex.fun/keylicense/300346
-http://sflex.fun/Sflex-Jio/300346/manifest.mpd
+#KODIPROP:inputstream.adaptive.license_key=http://sflex.live/keylicense/300346
+http://sflex.live/Sflex-Jio/300346/manifest.mpd
 
 #EXTINF:-1 tvg-id="ZCLU" tvg-logo="https://img.media.jio.com/tvpimages/41/55/304099_1768467977325_l_medium.jpg" group-title="Movies" tvg-language="Telugu",Zee Cinemalu HD
 http://tv.cloudcdn.me:80/live.ts?channelId=43467&uid=8399&deviceMac=00:1A:79:12:AB:2A
@@ -54,16 +54,16 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_key=http://sflex.fun/keylicense/302077
 http://sflex.fun/Sflex-Jio/302077/manifest.mpd
 
-#EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu HD
+#EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu1
 http://1.sharkpro.ink:80/live/5124584151/7972790963/652688.ts
 
-#EXTINF:-1 tvg-id="zt" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu" tvg-language="Telugu",Zee Telugu HD
+#EXTINF:-1 tvg-id="zt" tvg-logo="https://img.media.jio.com/tvpimages/46/63/300348_1768311189162_l_medium.jpg" group-title="Telugu", Zee Telugu2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=http://sflex.fun/keylicense/304102
-http://sflex.fun/Sflex-Jio/304102/manifest.mpd
+#KODIPROP:inputstream.adaptive.license_key=http://sflex.live/keylicense/300348
+http://sflex.live/Sflex-Jio/300348/manifest.mpd
 
-#EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu HD
+#EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu3
 http://livebox.pro:80/live/Hs123/Hs123/23316.ts
 
 #EXTINF:-1 tvg-id="zac" tvg-logo="https://img.media.jio.com/tvpimages/57/61/300309_1753870628536_l_medium.jpg" group-title="Movies" tvg-language="Hindi",Anmol Cinema
