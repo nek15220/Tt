@@ -64,7 +64,7 @@ http://1.sharkpro.ink:80/live/5124584151/7972790963/652688.ts
 http://sflex.live/Sflex-Jio/300348/manifest.mpd
 
 #EXTINF:-1 tvg-id="Zee-Telugu" tvg-logo="https://img.media.jio.com/tvpimages/69/97/304102_1768463514417_l_medium.jpg" group-title="Telugu", Zee Telugu3
-http://livebox.pro:80/live/Hs123/Hs123/23316.ts
+http://tv.cloudcdn.me:80/live.ts?channelId=43468&uid=8399&deviceMac=00:1A:79:12:AB:2A
 
 #EXTINF:-1 tvg-id="zac" tvg-logo="https://img.media.jio.com/tvpimages/57/61/300309_1753870628536_l_medium.jpg" group-title="Movies" tvg-language="Hindi",Anmol Cinema
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
